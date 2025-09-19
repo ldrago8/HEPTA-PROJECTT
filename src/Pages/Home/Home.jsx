@@ -1,0 +1,152 @@
+import React from 'react';
+import './Home.css';
+import home from '../../Assets/home.png';
+import home1 from '../../Assets/home1.jpg';
+import food from '../../Assets/food.png';
+import resort from '../../Assets/resort.png';
+import hotelroom from '../../Assets/hotelroom.png';
+import climbing from '../../Assets/climbing.png';
+import Foods from '../Foods/Foods';
+import Customers from '../Customers/Customers';
+import Slideshow from '../Slideshow/Slideshow';
+
+const Home = () => {
+  return (
+    <div>
+      <div className="main">
+        <img src={home} alt="travel" className="image" />
+        <div className="logo" data-aos="fade-down" data-aos-delay="150">Hepta</div>
+        <div className="text">
+          <h1 data-aos="fade-up" data-aos-delay="150">Travel & Tour</h1>
+          <h4 data-aos="fade-up" data-aos-delay="250">A free template by Colorlib. Download and Share!</h4>
+          <button data-aos="fade-up" data-aos-delay="350">Visit Colorlib</button>
+        </div>
+      </div>
+
+   
+      <div className="main1" data-aos="fade-up" data-aos-offset="160">
+        <img src={home1} alt="travel" className="image1" />
+        <div className="heading">
+          <h1>Welcome To Our Website</h1>
+          <p>
+            Far far away, behind the word mountains, far from the countries Vokalia and Consonantia,<br></br>
+            there live the blind texts. Separated they live in Bookmarksgrove right at the coast of<br></br>
+            the Semantics, a large language ocean.
+          </p>
+          <p>
+            A small river named Duden flows by their place and supplies it with the necessary
+            regelialia.
+          </p>
+        </div>
+      </div>
+
+      
+      <div className="section" data-aos="fade-up" data-aos-offset="160">
+        <div className="time">
+          <h1>Experience Once In Your Life Time</h1>
+          <p>
+            Far far away, behind the word mountains, far from the countries Vokalia and Consonantia,<br></br>
+            there live the blind texts. Separated they live in Bookmarksgrove right at the coast of<br></br>
+            the Semantics, a large language ocean.
+          </p>
+        </div>
+        <Foods />
+      </div>
+
+     
+      <div className="section1" data-aos="fade-up" data-aos-offset="160">
+        <div className="tour">
+          <h1>International Tour Management.</h1>
+          <p>
+            Far far away, behind the word mountains, far from the countries Vokalia and Consonantia,<br></br>
+            there live the blind texts. Separated they live in Bookmarksgrove right at the coast of<br></br>
+            the Semantics, a large language ocean.
+          </p>
+        </div>
+        <Slideshow />
+      </div>
+
+     
+      <div className="blog-section" data-aos="fade-up" data-aos-offset="160">
+        <div className="blogs">
+          <h1>Recent Blog Post</h1>
+          <p>
+            Far far away, behind the word mountains, far from the countries Vokalia and Consonantia,<br></br>
+            there live the blind texts. Separated they live in Bookmarksgrove right at the coast of<br></br>
+            the Semantics, a large language ocean.
+          </p>
+          <div className="blog-images">
+            <div className="blog-card">
+              <img src={food} alt="food" />
+              <p>February 26, 2018</p>
+              <h1>45 Best Places To Unwind</h1>
+              <p>
+                Far far away, behind the word mountains, far from the countries Vokalia and
+                Consonantia, there live the blind texts.
+              </p>
+            </div>
+            <div className="blog-card">
+              <img src={resort} alt="resort" />
+              <p>February 26, 2018</p>
+              <h1>45 Best Places To Unwind</h1>
+              <p>
+                Far far away, behind the word mountains, far from the countries Vokalia and
+                Consonantia, there live the blind texts.
+              </p>
+            </div>
+            <div className="blog-card">
+              <img src={hotelroom} alt="hotel room" />
+              <p>February 26, 2018</p>
+              <h1>45 Best Places To Unwind</h1>
+              <p>
+                Far far away, behind the word mountains, far from the countries Vokalia and
+                Consonantia, there live the blind texts.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+   
+      <Customers />
+
+  
+      <div className="destination">
+        <h1>Top Destination</h1>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. In dolor, iusto doloremque quo<br></br>
+          odio repudiandae sunt eveniet? Enim facilis laborum voluptate id porro, culpa maiores<br></br>
+          quis, blanditiis laboriosam alias. Sed.
+        </p>
+        <div className="top_destination">
+          <div className="reviews">
+            <img src={food} alt="food" />
+            <h1>Food & Wines</h1>
+            <span>{'\u2605\u2605\u2605\u2605\u2606'}</span>
+            <span>3239 reviews</span>
+          </div>
+          <div className="reviews">
+            <img src={resort} alt="resort" />
+            <h1>Resort & Spa</h1>
+            <span>{'\u2605\u2605\u2605\u2605\u2606'}</span>
+            <span>4921 reviews</span>
+          </div>
+          <div className="reviews">
+            <img src={hotelroom} alt="hotelroom" />
+            <h1>HotelRooms</h1>
+            <span>{'\u2605\u2605\u2605\u2605\u2606'}</span>
+            <span>2112 reviews</span>
+          </div>
+          <div className="reviews">
+            <img src={climbing} alt="climbing" />
+            <h1>Mountain Climbing</h1>
+            <span>{'\u2605\u2605\u2605\u2605\u2606'}</span>
+            <span>6421 reviews</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default Home;

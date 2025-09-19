@@ -1,0 +1,260 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.main {
+  width: 100%;
+  height: 100vh;
+  height: 100svh;
+  position: relative;
+  overflow: hidden;
+}
+
+.main img.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transform: none;
+  filter: brightness(1) contrast(1);
+}
+
+.main::after { display: none; }
+
+.logo {
+  position: absolute;
+  top: 10%;
+  left: 5%;
+  font-size: 28px;
+  color: white;
+  font-weight: 700;
+  font-family: 'Playfair Display', serif;
+  z-index: 2;
+}
+
+.text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  padding: 30px;
+  z-index: 2;
+}
+
+.text h1 { font-size: 4.5rem; line-height: 1.1; letter-spacing: 0.5px; margin-bottom: 16px; font-weight: 700; color: #ffffff; }
+
+.text h4 { margin-bottom: 34px; font-size: 1.1rem; color: #ffffff; font-weight: 400; letter-spacing: 0.3px; }
+
+.text button { font-size: 0.95rem; color: #fff; border: 2px solid #fff; background: transparent; border-radius: 30px; padding: 12px 28px; cursor: pointer; letter-spacing: 0.5px; text-transform: uppercase; }
+.text button:hover { background: #fff; color: #000; }
+
+/* Right-side hero dots like the template */
+.hero-dots {
+  position: absolute;
+  right: 24px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 2;
+}
+.hero-dots .dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.5);
+  border: 1px solid rgba(255,255,255,0.8);
+  cursor: pointer;
+  transition: transform 200ms ease, background 200ms ease;
+}
+.hero-dots .dot:hover { transform: scale(1.2); background: rgba(255,255,255,0.8); }
+.hero-dots .dot.active { background: #ffffff; }
+.main1 {
+  margin-top: 80px;
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  padding: 0 5%;
+}
+
+.image1 {
+  width: 50%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.heading {
+  flex: 1;
+}
+
+.heading h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.heading p {
+  line-height: 1.6;
+  margin-bottom: 10px;
+  color: gray;
+}
+
+.section,
+.section1 {
+  padding: 40px 20px;
+  margin-top: 40px;
+  margin-bottom: 50px;
+}
+
+.section {
+  background-color: azure;
+}
+
+.section1 {
+  background-color: white;
+}
+
+.time,
+.tour {
+  text-align: center;
+  max-width: 800px;
+  margin: auto;
+}
+
+.time h1,
+.tour h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.tour p {
+  color: gray;
+}
+
+.blog-section {
+  background-color: #f9f9f9;
+  padding: 50px 20px;
+}
+
+.blogs {
+  text-align: center;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.blogs h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.blogs p {
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+.blog-images {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.blog-card {
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  width: 300px;
+  text-align: center;
+}
+
+.blog-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.blog-card p {
+  font-size: 0.9rem;
+  color: #777;
+}
+
+.blog-card h1 {
+  font-size: 1.2rem;
+  margin: 10px 0;
+}
+
+
+.destination {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.destination p {
+  color: gray;
+}
+
+.top_destination {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.reviews {
+  text-align: center;
+}
+
+.reviews img {
+  width: 200px;
+  height: auto;
+  border-radius: 5px;
+}
+
+.reviews h1 {
+  font-size: 1rem;
+}
+
+.reviews span {
+  display: inline-block;
+  margin-left: 10px;
+  color: cornflowerblue;
+}
+
+/* Responsive Media Queries */
+@media (max-width: 1024px) {
+  .text h1 { font-size: 3.2rem; }
+  .main1 {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+  .image1 {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .logo { font-size: 22px; top: 20px; left: 20px; }
+  .text { width: 92%; padding: 0; left: 50%; transform: translate(-50%, -50%); }
+  .text h1 { font-size: 2.2rem; }
+  .text h4 { font-size: 0.95rem; }
+  .blog-images {
+    gap: 20px;
+  }
+  .hero-dots { right: 12px; gap: 8px; }
+}
+
+@media (max-width: 480px) {
+  .text { width: calc(100% - 40px); padding: 0 0; }
+  .text h1 { font-size: 1.9rem; }
+  .text h4 { font-size: 0.9rem; }
+  .text button { padding: 12px 24px; min-height: 44px; }
+}
+

@@ -1,0 +1,44 @@
+:root {
+  --hepta-text: #2c2c2c;
+  --hepta-muted: #6b6b6b;
+  --hepta-accent: #65c0ba;
+  --hepta-bg: #ffffff;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  font-family: 'Mulish', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  color: var(--hepta-text);
+  background: var(--hepta-bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* prevent background scroll when menu open */
+body.no-scroll { overflow: hidden; }
+
+h1, h2, h3, h4 {
+  font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  color: var(--hepta-text);
+}
+
+p, span, a, li, button, input, textarea {
+  font-family: 'Mulish', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  color: var(--hepta-text);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
